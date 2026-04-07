@@ -1,10 +1,12 @@
 import "./About.css";
+import Navbar from "../../components/Navbar/Navbar.jsx";
 
 function About() {
     return (
         <div>
-            About
+            <Navbar/>
+            <h1>About Us</h1>
         </div>
-    )
+    );
 }
 export default About;

@@ -1,10 +1,12 @@
 import "./OurService.css";
+import Navbar from "../../components/Navbar/Navbar.jsx";
 
 
 function Service() {
     return (
     <div>
-        Service
+        <Navbar/>
+    <h1>Our Service</h1>
     </div>
     )
 }

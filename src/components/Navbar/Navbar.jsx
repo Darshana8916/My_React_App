@@ -1,29 +1,16 @@
 import "./Navbar.css";
+import {Link} from "react-router";
 
-function Navbar({ active }) {
+
+function Navbar() {
   return (
-    <div className="navbar">
-      <a
-        href="/home"
-        className="nav-menu"
-        style={{ fontWeight: active === "home" ? "bold" : "normal" }}
-      >
-        Home🏡
-      </a>
-      <a
-        href="/about"
-        className="nav-menu"
-        style={{ fontWeight: active === "about" ? "bold" : "normal" }}
-      >
-        About Us😊
-      </a>
-      <a
-        href="/contact"
-        className="nav-menu"
-        style={{ fontWeight: active === "contact" ? "bold" : "normal" }}
-      >
-        Contact📞
-      </a>
+    <div>
+    <Link to ="">Home</Link>
+    <Link to="/about">About</Link>
+    <Link to="/contact">Contact</Link>
+    <Link to="/our-services">Our Services</Link>
+
+
     </div>
   );
 }
