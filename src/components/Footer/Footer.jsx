@@ -1,10 +1,11 @@
 import "./Footer.css";
 
 function Footer() {
-    return 
-    <div>
+    return (
+    <div className="footer">
         Footer
     </div>
+    ); 
 }
 
 export default Footer;

@@ -1,8 +1,5 @@
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router";
-import "./views/Home/Home.css";
-import "./views/About/About.css";
-import "./views/Contact/Contact.css";
 import Home from "./views/Home/Home.jsx";
 import About from "./views/About/About.jsx";
 import Contact from "./views/Contact/Contact.jsx";

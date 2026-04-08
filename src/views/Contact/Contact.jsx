@@ -1,13 +1,21 @@
-import "./Contact.css";
 import Navbar from "../../components/Navbar/Navbar.jsx";
+import Footer from "../../components/Footer/Footer.jsx";
+import "./Contact.css";
+import BodyContainer  from "../../components/BodyContainer/BodyContainer.jsx";
+
 
 
 function Contact() {
   return (
     <div> 
-      <Navbar/>
+      <Navbar active="contact" />
+      <BodyContainer>
       <h1>Contact Us</h1>
-         </div>
+
+      </BodyContainer>
+      <Footer/>
+
+    </div>
   );
 }
 export default Contact;
