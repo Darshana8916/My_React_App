@@ -1,4 +1,6 @@
-.main-container {
-    margin: 0;
-    padding: 0;
+.product-container {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 20px;
+    border-radius: 20px;
 }
